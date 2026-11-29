@@ -15,13 +15,25 @@ I am a hands-on software engineer and IT leader with experience building and mai
 
 ## Technologies
 
-| Area | Technologies |
-| --- | --- |
-| Backend | Python, FastAPI, Node.js, TypeScript, JavaScript, PHP |
-| Databases | PostgreSQL, MySQL, SQL Server, SQLite |
-| Application development | Next.js, React, Prisma |
-| Infrastructure and tools | Microsoft Azure, Linux, GitHub, GitHub Actions |
-| Data and automation | SQL, Python, Excel, VBA, ETL |
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Application development**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+
+**Infrastructure and tools**
+
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+**Data and automation**
+
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![VBA](https://img.shields.io/badge/VBA-475569?style=flat-square) ![ETL](https://img.shields.io/badge/ETL-475569?style=flat-square)
 
 ## Current interests
 
