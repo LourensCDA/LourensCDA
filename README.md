@@ -2,9 +2,9 @@
 
 <img src="assets/lourens-sprite.png" align="right" width="112" alt="Lourens — AI Village pixel-art avatar" />
 
-**Backend Software Engineer & IT Leader | BSc Computing | API Integration | Azure | Business Automation**
+**Backend Software Engineer & IT Leader | Python, SQL, Node.js/TypeScript | APIs & Integrations | Email, SMS & WhatsApp Automation | Azure Deployment**
 
-**BSc Computing completed (2026)** · Based in Gauteng, South Africa.
+Based in Gauteng, South Africa.
 
 I am a hands-on software engineer and IT leader with experience building and maintaining business applications, backend services, integrations and automated data workflows. My background in reporting, economics and econometrics helps me connect technical solutions to practical business requirements.
 
@@ -16,7 +16,6 @@ I am a hands-on software engineer and IT leader with experience building and mai
 - **Technical Leadership** — Bridging technical implementation and business requirements.
 - **Data & Analytical Thinking** — Applying economics, econometrics and computing to practical business problems.
 - **Cloud & Application Deployment** — Deploying and maintaining applications and infrastructure.
-- **Applied AI & Innovation** — Exploring AI agents, MCP and practical AI integrations.
 
 ## Education
 
@@ -61,9 +60,19 @@ I am a hands-on software engineer and IT leader with experience building and mai
 - Automated testing and reproducible application deployments
 - Model Context Protocol (MCP), local language models and practical AI integrations
 
-## Portfolio
+## Featured projects
 
-Explore my public repositories for examples of software development, integrations and automation. I am developing further original demonstration projects using fictional data and independently written code.
+Demonstration projects with original code, fictional community-workshop data, tests and setup instructions.
+
+| Project | What it shows | Stack |
+|---|---|---|
+| [read-only-stock-api](https://github.com/LourensCDA/read-only-stock-api) | Stock lookup API with pagination and low-stock results; read-only data access by design | Python, FastAPI, SQLite |
+| [operations-dashboard-demo](https://github.com/LourensCDA/operations-dashboard-demo) | Equipment and low-stock dashboard with viewer and coordinator roles, CSV export and a change log | Python, FastAPI, Jinja2, SQLite |
+| [document-batch-generator](https://github.com/LourensCDA/document-batch-generator) | PDF attendance certificates from CSV with stable numbering, safe re-runs and crash recovery | Python, ReportLab |
+| [bookings-api](https://github.com/LourensCDA/bookings-api) | Booking API that refuses double bookings and never overfills, even under repeated or racing requests | TypeScript, Node.js, SQLite |
+| [scheduled-report-delivery](https://github.com/LourensCDA/scheduled-report-delivery) | Weekly Excel report delivered exactly once, safe across re-runs, failed copies and crashes | Python, openpyxl, SQLite |
+| [secure-file-transfer-lab](https://github.com/LourensCDA/secure-file-transfer-lab) | Local lab for safe upload and download with per-account storage, size limits and an audit trail | Python, FastAPI |
+| [python-service-starter](https://github.com/LourensCDA/python-service-starter) | Template for a command-line service: settings checks, safe logging, clear exit codes and a careful retry | Python |
 
 ## Connect
 
