@@ -1,6 +1,6 @@
 # Lourens Botha
 
-**Backend Software Engineer | API & Systems Integration | Azure & Application Deployment**
+**Backend Software Engineer & IT Leader | BSc Computing | API Integration | Azure | Business Automation**
 
 **BSc Computing graduate** · Based in Gauteng, South Africa.
 
