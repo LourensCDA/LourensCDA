@@ -1,5 +1,7 @@
 # Lourens Botha
 
+<img src="assets/lourens-sprite.png" align="right" width="112" alt="Lourens — AI Village pixel-art avatar" />
+
 **Backend Software Engineer & IT Leader | BSc Computing | API Integration | Azure | Business Automation**
 
 **BSc Computing completed (2026)** · Based in Gauteng, South Africa.
