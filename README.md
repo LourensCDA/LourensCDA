@@ -2,9 +2,13 @@
 
 **Backend Software Engineer | API & Systems Integration | Azure & Application Deployment**
 
-Based in Gauteng, South Africa.
+**BSc Computing graduate** · Based in Gauteng, South Africa.
 
 I am a hands-on software engineer and IT leader with experience building and maintaining business applications, backend services, integrations and automated data workflows. My background in reporting, economics and econometrics helps me connect technical solutions to practical business requirements.
+
+## Education
+
+- **Bachelor of Science (BSc) in Computing — successfully completed**
 
 ## What I work on
 
