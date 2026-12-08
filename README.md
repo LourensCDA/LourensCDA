@@ -6,6 +6,15 @@
 
 I am a hands-on software engineer and IT leader with experience building and maintaining business applications, backend services, integrations and automated data workflows. My background in reporting, economics and econometrics helps me connect technical solutions to practical business requirements.
 
+## Core Strengths
+
+- **Backend Engineering & Systems Design** — Developing maintainable applications, services and APIs.
+- **Systems Integration & Automation** — Connecting platforms and streamlining business processes.
+- **Technical Leadership** — Bridging technical implementation and business requirements.
+- **Data & Analytical Thinking** — Applying economics, econometrics and computing to practical business problems.
+- **Cloud & Application Deployment** — Deploying and maintaining applications and infrastructure.
+- **Applied AI & Innovation** — Exploring AI agents, MCP and practical AI integrations.
+
 ## Education
 
 - **Bachelor of Science (BSc) in Computing — successfully completed**
