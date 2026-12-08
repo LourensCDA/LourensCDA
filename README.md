@@ -2,7 +2,7 @@
 
 **Backend Software Engineer & IT Leader | BSc Computing | API Integration | Azure | Business Automation**
 
-**BSc Computing graduate** · Based in Gauteng, South Africa.
+**BSc Computing completed (2026)** · Based in Gauteng, South Africa.
 
 I am a hands-on software engineer and IT leader with experience building and maintaining business applications, backend services, integrations and automated data workflows. My background in reporting, economics and econometrics helps me connect technical solutions to practical business requirements.
 
@@ -17,7 +17,10 @@ I am a hands-on software engineer and IT leader with experience building and mai
 
 ## Education
 
-- **Bachelor of Science (BSc) in Computing — successfully completed**
+- **BSc in Computing (major: Computer Science)** — University of South Africa (UNISA), completed 2026
+- **BCom Honours Econometrics** — University of Johannesburg (UJ), 2008
+- **BCom Economics and Econometrics** — University of Johannesburg (UJ), 2007
+- **Microsoft Exam 98-364: Database Fundamentals** — 2015
 
 ## What I work on
 
