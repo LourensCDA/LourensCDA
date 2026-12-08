@@ -12,6 +12,7 @@ I am a hands-on software engineer and IT leader with experience building and mai
 
 - **Backend Engineering & Systems Design** — Developing maintainable applications, services and APIs.
 - **Systems Integration & Automation** — Connecting platforms and streamlining business processes.
+- **Communications Automation & Integration** — Developing automated email, SMS and WhatsApp communications and integrating messaging services into business workflows.
 - **Technical Leadership** — Bridging technical implementation and business requirements.
 - **Data & Analytical Thinking** — Applying economics, econometrics and computing to practical business problems.
 - **Cloud & Application Deployment** — Deploying and maintaining applications and infrastructure.
@@ -28,6 +29,7 @@ I am a hands-on software engineer and IT leader with experience building and mai
 
 - Backend development, REST APIs and third-party integrations
 - SQL databases, ETL, reporting and business process automation
+- Automated email and messaging workflows, SMS delivery tracking and WhatsApp service integrations
 - Application deployment pipelines, Azure virtual machines and Linux environments
 - Technical leadership and operational support
 
